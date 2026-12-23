@@ -193,25 +193,6 @@ a { text-decoration: none; color: inherit; }
 }
 
 /* ============================================
-   Shelf Line
-   ============================================ */
-.shelf-line {
-  height: 12px;
-  background: linear-gradient(to bottom, var(--border), var(--muted));
-  border-radius: 4px;
-  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
-  position: relative;
-}
-.shelf-line::after {
-  content: '';
-  position: absolute;
-  top: 100%;
-  left: 5%; right: 5%;
-  height: 10px;
-  background: radial-gradient(circle at top, rgba(0,0,0,0.05) 0%, transparent 70%);
-}
-
-/* ============================================
    Video
    ============================================ */
 video {
