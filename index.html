@@ -3,9 +3,9 @@
 
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Niah's Portfolio | Niah's House</title>
-    <link rel="icon" type="image/svg+xml" href="assets/assets/icons/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23FCE4EE'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='34' fill='%23D66C92'%3E%E2%9C%BF%3C/text%3E%3C/svg%3E" />
     <meta name="description"
       content="Ananiah Jacob's creative portfolio — content, art, writing, and interactive projects." />
     <meta property="og:type" content="website" />
@@ -30,109 +30,6 @@
       href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Outfit:wght@100..900&display=swap"
       rel="stylesheet">
     <link rel="stylesheet" href="style.css" />
-    <style>
-      .tool-logo,
-      .tool-figma,
-      .tool-veo,
-      .tool-elevenlabs,
-      .tool-n8n,
-      .tool-make {
-        color: var(--primary);
-        background: transparent;
-      }
-
-      .angel-demons-feature {
-        display: grid;
-        grid-template-columns: minmax(0, 1.05fr) minmax(15rem, .85fr);
-        gap: 1rem;
-        padding: 1rem;
-        overflow: hidden;
-        border: 1px solid var(--border);
-        border-radius: 1.5rem;
-        background: var(--card);
-        box-shadow: 0 8px 28px rgba(0, 0, 0, .08);
-      }
-
-      .angel-demons-preview {
-        min-height: 19rem;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        gap: .75rem;
-        padding: 2rem;
-        border-radius: 1rem;
-        text-align: center;
-        color: #fff8fc;
-        background: radial-gradient(ellipse at 20% 20%, rgba(255, 226, 244, .32), transparent 38%), radial-gradient(ellipse at 80% 80%, rgba(142, 102, 178, .55), transparent 42%), linear-gradient(135deg, #35233e, #171322 65%, #3c2547);
-      }
-
-      .angel-demons-kicker {
-        font-size: .7rem;
-        letter-spacing: .25em;
-        text-transform: uppercase;
-        opacity: .8;
-      }
-
-      .angel-demons-title {
-        font: 600 clamp(2.3rem, 6vw, 4.5rem)/1 var(--font-serif);
-      }
-
-      .angel-demons-title span {
-        font-style: italic;
-        font-size: .6em;
-        color: #f3c4d6;
-      }
-
-      .angel-demons-note {
-        font: italic 1rem var(--font-serif);
-        opacity: .8;
-      }
-
-      .angel-demons-copy {
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-        justify-content: center;
-        padding: 1.5rem;
-      }
-
-      .angel-demons-video {
-        grid-column: 1/-1;
-        display: grid;
-        grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
-        align-items: center;
-        gap: 1rem;
-        padding: 1rem 1.25rem;
-        border-radius: 1rem;
-        background: rgba(255, 255, 255, .55);
-        color: var(--muted-foreground);
-        font-size: .9rem;
-      }
-
-      .angel-demons-video video {
-        display: block;
-        width: 100%;
-        max-height: 22rem;
-        border-radius: .75rem;
-        background: #21172a;
-      }
-
-      @media(max-width:700px) {
-        .angel-demons-feature {
-          grid-template-columns: 1fr;
-        }
-
-        .angel-demons-video {
-          grid-template-columns: 1fr;
-        }
-
-        .angel-demons-preview {
-          min-height: 15rem;
-        }
-      }
-
-    </style>
   </head>
 
   <body>
@@ -150,10 +47,11 @@
       <div class="nav-inner"><button class="nav-btn active"
           data-target="welcome">Welcome</button><button class="nav-btn"
           data-target="about">About</button><button class="nav-btn" data-target="brand-work">Brand
-          stories</button><button class="nav-btn" data-target="reels">Stories in
-          motion</button><button class="nav-btn" data-target="projects">Stories in
-          code</button><button class="nav-btn" data-target="angel-demons">Angel vs
-          Demon</button><button class="nav-btn" data-target="creative-work">Words</button><button
+          stories</button><button class="nav-btn" data-target="spec-work">Spec work</button><button
+          class="nav-btn" data-target="projects">Code</button><button class="nav-btn"
+          data-target="creative-work">Posters</button><button class="nav-btn"
+          data-target="reels">Reels</button><button class="nav-btn" data-target="art-writing">Art
+          &amp; words</button><button class="nav-btn" data-target="skills">Skills</button><button
           class="nav-btn" data-target="contact">Contact</button></div>
     </nav>
     <div class="page-wrap">
@@ -183,7 +81,7 @@
                   <path
                     d="M12 11.5C10.5 11.5 8 13 8 15C8 17 10.5 18.5 12 18.5C13.5 18.5 16 17 16 15C16 13 13.5 11.5 12 11.5ZM4.5 6C3 6 2 7 2 8.5C2 10.5 5 12 6.5 12C8 12 10 10.5 10 8.5C10 7 9 6 7.5 6C6.5 6 5.5 6 4.5 6ZM19.5 6C18.5 6 17.5 6 16.5 6C15 6 14 7 14 8.5C14 10.5 16 12 17.5 12C19 12 22 10.5 22 8.5C22 7 21 6 19.5 6Z" />
                 </svg></span>
-              <div class="shimmer"></div>
+              <span class="shimmer" aria-hidden="true"></span>
             </button>
           </div>
         </div>
@@ -191,7 +89,7 @@
       <div class="rooms"
         style="position:relative;z-index:10;width:100%;display:flex;flex-direction:column;align-items:center;">
         <section id="about" class="wallpaper-bg"
-          style="width:100%;padding:8rem 0;scroll-margin-top:2.5rem;">
+          style="width:100%;padding:4.5rem 0;scroll-margin-top:2.5rem;">
           <div class="section-inner">
             <h2 class="section-title reveal">about me ✿</h2>
             <div class="about-grid" style="margin-top:3rem;">
@@ -205,7 +103,7 @@
                         <div class="stamp-photo-border">
                           <div class="stamp-photo"><img
                               src="https://res.cloudinary.com/dg1zcff2r/image/upload/q_auto/f_auto/v1780390642/WhatsApp_Image_2026-05-30_at_20.08.46_2_b9f9yw.jpg"
-                              alt="Ananaiah" loading="lazy" />
+                              alt="Ananiah" loading="lazy" />
                             <div class="stamp-tint"></div>
                           </div>
                           <div class="stamp-caption"><span class="label">Niah's House</span><span
@@ -259,57 +157,11 @@
             </div>
           </div>
         </section>
-        <div class="section-divider" style="z-index:10;">
-          <div class="line"></div>
-        </div>
-        <section id="spec-work" style="width:100%;padding:8rem 0;scroll-margin-top:2.5rem;">
+        <section id="spec-work" style="width:100%;padding:4.5rem 0;scroll-margin-top:2.5rem;">
           <div class="section-inner">
             <h2 class="section-title reveal">spec work</h2>
-            <div class="strategy-section"><span class="strategy-label">"content strategy"</span>
-              <div class="strategy-intro">
-                <div class="project-badge">Concept Brief</div>
-                <h3><em>Meowcha</em>, a cat café × matcha brand concept.</h3>
-                <p>Built for Gen-Z and millennial city-dwellers who love slow mornings, soft
-                  aesthetics, and cat company. The visual identity and content calendar were
-                  designed to feel cozy, playful, and quietly indulgent. The kind of place you'd
-                  take yourself on a Sunday.</p>
-              </div>
-              <div class="meowcha-grid">
-                <div class="reveal">
-                  <div class="wood-frame meowcha-brand-frame" style="position:relative;">
-                    <div class="frame-nail"></div>
-                    <div class="frame-nail-line"></div><img
-                      src="assets/assets/meowcha-concept-board.png"
-                      alt="ChatGPT AI-generated mockup board for the Meowcha cat café and matcha concept"
-                      loading="lazy" />
-                  </div>
-                  <p class="meowcha-caption">AI-generated mockup made with ChatGPT · Meowcha concept
-                    by me</p>
-                </div>
-                <div class="reveal reveal-delay-1">
-                  <div class="calendar-frame">
-                    <div class="calendar-topbar"><span class="dot-red"></span><span
-                        class="dot-yellow"></span><span class="dot-green"></span><span
-                        class="calendar-filename">meowcha_content_calendar.xlsx</span></div><img
-                      src="https://res.cloudinary.com/dg1zcff2r/image/upload/q_auto/f_auto/v1776933655/image_1776793036583_nvqw7y.png"
-                      alt="Two-week content calendar for Meowcha" loading="lazy" />
-                  </div>
-                  <p class="meowcha-caption">Two-week content calendar mapped to the brand's tone
-                    &amp; visuals</p>
-                </div>
-              </div>
-              <div class="reveal" style="margin-top:2rem;text-align:center;"><a
-                  href="meowcha-brief.html" target="_blank" rel="noopener noreferrer"
-                  class="project-link"
-                  style="display:inline-flex;align-items:center;gap:0.5rem;font-size:0.85rem;padding:0.6rem 1.2rem;border-radius:2rem;background:var(--primary, #f4b8d0);text-decoration:none;">
-                  how Meowcha was made <svg width="13" height="13" viewBox="0 0 24 24" fill="none"
-                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                    stroke-linejoin="round">
-                    <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" />
-                    <polyline points="15,3 21,3 21,9" />
-                    <line x1="10" y1="14" x2="21" y2="3" />
-                  </svg></a></div>
-              <article class="spec-work-card reveal" style="margin-top:3rem;">
+            <div class="strategy-section">
+              <article class="spec-work-card reveal" style="margin-top:2.5rem;">
                 <div class="spec-work-cover meowcha-cover"><img
                     src="assets/assets/meowcha-spec-card-art.png"
                     alt="Illustrated Meowcha matcha cup with cats, used as the concept brief cover art"
@@ -367,12 +219,7 @@
             </div>
           </div>
         </section>
-        <div class="section-divider" style="z-index:10;"><svg class="heart-divider" width="24"
-            height="24" viewBox="0 0 24 24" fill="currentColor">
-            <path
-              d="M12 21.35L10.55 20.03C5.4 15.36 2 12.28 2 8.5C2 5.42 4.42 3 7.5 3C9.24 3 10.91 3.81 12 5.09C13.09 3.81 14.76 3 16.5 3C19.58 3 22 5.42 22 8.5C22 12.28 18.6 15.36 13.45 20.04L12 21.35Z" />
-          </svg></div>
-        <section id="brand-work" class="wallpaper-bg" style="width:100%;padding:8rem 0;">
+        <section id="brand-work" class="wallpaper-bg" style="width:100%;padding:4.5rem 0;scroll-margin-top:2.5rem;">
           <div class="section-inner">
             <h2 class="section-title reveal">brand stories</h2>
             <div class="brand-cards"><button class="brand-card-btn reveal"
@@ -502,43 +349,11 @@
                       rel="noopener noreferrer">click to watch the reels →</a>
                   </div>
                 </div>
-              </article><a class="brand-card-btn brand-card-link reveal reveal-delay-2"
-                href="https://reeltwin-ai.netlify.app/" target="_blank" rel="noopener noreferrer">
-                <div class="wood-frame brand-card-inner" style="position:relative;">
-                  <div class="frame-nail"></div>
-                  <div class="frame-nail-line"></div>
-                  <div class="brand-pattern brand-pattern-reeltwin"><img class="brand-pattern-art"
-                      src="assets/assets/reeltwin-card-art.png"
-                      alt="Pastel AI brain illustration for ReelTwin AI" loading="lazy" /></div>
-                  <div class="brand-card-copy">
-                    <h3 class="brand-card-title">ReelTwin AI</h3>
-                    <p class="brand-card-desc">Previous work building the marketing layer, website,
-                      and n8n lead-operations systems for an AI video-avatar offer.</p>
-                    <p class="brand-card-cta">view website →</p>
-                  </div>
-                </div>
-              </a><a class="brand-card-btn brand-card-link reveal reveal-delay-3"
-                href="https://aryanvs001-svg.github.io/Aryan/" target="_blank"
-                rel="noopener noreferrer">
-                <div class="wood-frame brand-card-inner" style="position:relative;">
-                  <div class="frame-nail"></div>
-                  <div class="frame-nail-line"></div>
-                  <div class="brand-pattern brand-pattern-aryan"><img class="brand-pattern-art"
-                      src="assets/assets/aryan-card-art.png"
-                      alt="Pastel film camera and clapperboard illustration for Aryan V.S Films"
-                      loading="lazy" /></div>
-                  <div class="brand-card-copy">
-                    <h3 class="brand-card-title">Aryan V.S Films</h3>
-                    <p class="brand-card-desc">Portfolio for filmmaker Aryan, designed and built by
-                      me. The cursor is a camera, so every visitor becomes the photographer.</p>
-                    <p class="brand-card-cta">visit website →</p>
-                  </div>
-                </div>
-              </a>
+              </article>
             </div>
           </div>
         </section>
-        <section id="creative-work" style="width:100%;padding:8rem 0;">
+        <section id="creative-work" style="width:100%;padding:4.5rem 0;scroll-margin-top:2.5rem;">
           <div class="section-inner">
             <h2 class="section-title reveal">posters</h2>
             <p class="creative-intro reveal"> A collection of visual work exploring layout,
@@ -583,7 +398,7 @@
           </div>
         </section>
         <section id="projects" class="wallpaper-bg"
-          style="width:100%;padding:8rem 0;scroll-margin-top:2.5rem;">
+          style="width:100%;padding:4.5rem 0;scroll-margin-top:2.5rem;">
           <div class="section-inner">
             <h2 class="section-title reveal">stories in code</h2>
             <article id="angel-demons" class="angel-demons-feature reveal"
@@ -625,16 +440,19 @@
                   <h3 class="project-title">Lavender's Run</h3>
                   <p class="project-desc">A tiny browser game about quitting your desk job.
                     Character, copy, concept, and code all mine.</p>
-                  <div class="case-study-notes">
-                    <p><strong>The vibe I wanted.</strong> Late stage capitalism burnout as a soft
-                      little game. Escapist, a little funny, zero guilt.</p>
-                    <p><strong>The references I pulled.</strong> 2007 internet: MySpace-era pink
-                      profiles, Sanrio Town, pixel flash games, and old dress-up game screens. The
-                      web when it was pink and weird and felt like yours.</p>
-                    <p><strong>The choice that made it work.</strong> The collectibles are unread
-                      emails and the start button is your resignation. The joke is the mechanic.
-                      Corporate dread turned into something you collect and leave behind.</p>
-                  </div><a href="https://nianiaxj.github.io/lavender-runs/" target="_blank"
+                  <details class="case-study-details">
+                    <summary>Behind the build ↓</summary>
+                    <div class="case-study-notes">
+                      <p><strong>The vibe I wanted.</strong> Late stage capitalism burnout as a soft
+                        little game. Escapist, a little funny, zero guilt.</p>
+                      <p><strong>The references I pulled.</strong> 2007 internet: MySpace-era pink
+                        profiles, Sanrio Town, pixel flash games, and old dress-up game screens. The
+                        web when it was pink and weird and felt like yours.</p>
+                      <p><strong>The choice that made it work.</strong> The collectibles are unread
+                        emails and the start button is your resignation. The joke is the mechanic.
+                        Corporate dread turned into something you collect and leave behind.</p>
+                    </div>
+                  </details><a href="https://nianiaxj.github.io/lavender-runs/" target="_blank"
                     rel="noopener noreferrer" class="project-link"> Play it <svg width="14"
                       height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                       stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -666,27 +484,30 @@
               </div>
               <div class="project-card soft-project-card reveal project-dandelion"
                 style="margin-top:2rem;">
-                <div class="project-img-wrap project-image-art recording-pending"><img
+                <div class="project-img-wrap project-image-art"><img
                     src="assets/assets/dandelion-wishes.png" alt="Dandelion Wishes night-sky screen"
-                    loading="lazy" /><span>Screen recording pending</span></div>
+                    loading="lazy" /></div>
                 <div class="project-content">
                   <div class="project-badge">Hand-tracking art</div>
                   <h3 class="project-title">Dandelion Wishes</h3>
                   <p class="project-desc">Generative art that answers to your hand. Point, and
                     flowers grow, move, and scatter particles into little poems. Concept, code, and
                     poetry all mine.</p>
-                  <div class="case-study-notes">
-                    <p><strong>The vibe I wanted.</strong> A garden you can touch through a screen.
-                      Slow, soft, and a little magical. No buttons or menus, just your hand and what
-                      grows from it.</p>
-                    <p><strong>The references I pulled.</strong> Webcam-toy-era internet. Flash
-                      games that used your camera for no reason other than joy. Flower fields,
-                      dandelion clocks, blowing seeds, and making a wish.</p>
-                    <p><strong>The choice that made it work.</strong> Gestures instead of clicks,
-                      and the flowers don't just bloom, they scatter into poems. Your movement
-                      becomes the interface and the reward is a line of poetry. The interaction is
-                      the writing.</p>
-                  </div><a href="https://nianiaxj.github.io/Dandelion-Wishes/" target="_blank"
+                  <details class="case-study-details">
+                    <summary>Behind the build ↓</summary>
+                    <div class="case-study-notes">
+                      <p><strong>The vibe I wanted.</strong> A garden you can touch through a screen.
+                        Slow, soft, and a little magical. No buttons or menus, just your hand and what
+                        grows from it.</p>
+                      <p><strong>The references I pulled.</strong> Webcam-toy-era internet. Flash
+                        games that used your camera for no reason other than joy. Flower fields,
+                        dandelion clocks, blowing seeds, and making a wish.</p>
+                      <p><strong>The choice that made it work.</strong> Gestures instead of clicks,
+                        and the flowers don't just bloom, they scatter into poems. Your movement
+                        becomes the interface and the reward is a line of poetry. The interaction is
+                        the writing.</p>
+                    </div>
+                  </details><a href="https://nianiaxj.github.io/Dandelion-Wishes/" target="_blank"
                     rel="noopener noreferrer" class="project-link"> Make a wish <svg width="14"
                       height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                       stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -745,7 +566,7 @@
             </div>
           </div>
         </section>
-        <section id="skills" style="width:100%;padding:5rem 0;">
+        <section id="skills" style="width:100%;padding:4rem 0;scroll-margin-top:2.5rem;">
           <div class="skills-wrap">
             <h3 class="skills-heading">skills &amp; tools</h3>
             <p class="skills-category-label">skills</p>
@@ -822,7 +643,7 @@
             </div>
           </div>
         </section>
-        <section id="reels" style="width:100%;padding:8rem 0;scroll-margin-top:2.5rem;">
+        <section id="reels" style="width:100%;padding:4.5rem 0;scroll-margin-top:2.5rem;">
           <div class="section-inner">
             <h2 class="section-title reveal">independent reels</h2>
             <p class="work-instagram-intro reveal">Short-form visual storytelling for art, poetry,
@@ -859,8 +680,10 @@
                 </div>
               </div>
             </div>
-          </div> ion><section id="art-writing" class="wallpaper-bg"
-            style="width:100%;padding:6rem 0;scroll-margin-top:2.5rem;">
+          </div>
+        </section>
+        <section id="art-writing" class="wallpaper-bg"
+          style="width:100%;padding:4.5rem 0;scroll-margin-top:2.5rem;">
             <div class="section-inner" style="text-align:center;">
               <h2 class="section-title reveal">stories in creation</h2>
               <p class="art-intro"> i'm a poet and artist, exploring the emotional realities of
@@ -910,7 +733,7 @@
                 </button></div>
             </div>
           </section>
-          <section id="contact" style="width:100%;padding:5rem 0 8rem;scroll-margin-top:2.5rem;">
+          <section id="contact" style="width:100%;padding:4.5rem 0 6rem;scroll-margin-top:2.5rem;">
             <div class="section-inner">
               <h2 class="section-title reveal">contact</h2>
               <div class="contact-inner" style="margin-top:4rem;">
@@ -992,7 +815,7 @@
     <div id="modal-room" class="modal-overlay" role="dialog" aria-modal="true"
       onclick="closeModal('modal-room')">
       <div class="modal-box" onclick="event.stopPropagation()"
-        style="max-width:48rem;padding:2rem 2.5rem;my:2rem;"><button class="modal-close"
+        style="max-width:48rem;padding:2rem 2.5rem;margin:2rem 0;"><button class="modal-close"
           onclick="closeModal('modal-room')" aria-label="Close">×</button>
         <h3 class="modal-title" id="modal-room-title">Art Room</h3>
         <p class="modal-subtitle" id="modal-room-subtitle">a small gallery, soft and slow</p>
