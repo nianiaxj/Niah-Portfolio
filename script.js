@@ -11,6 +11,17 @@ function smoothScrollTo(sectionId) {
   if (el) el.scrollIntoView({ behavior: 'smooth' });
 }
 
+function copyEmail(btn) {
+  const email = 'ananiah.biju@gmail.com';
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(email).then(() => {
+      const original = btn.textContent;
+      btn.textContent = 'Copied!';
+      setTimeout(() => { btn.textContent = original; }, 1400);
+    }).catch(() => {});
+  }
+}
+
 // ============================================
 // Sparkle sound (Web Audio API)
 // ============================================
