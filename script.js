@@ -182,18 +182,7 @@ function playSparkle() {
   document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 })();
 
-// ============================================
-// Parallax House on scroll
-// ============================================
-(function initParallax() {
-  const houseWrap = document.querySelector('.hero-house-wrap');
-  if (!houseWrap) return;
-
-  window.addEventListener('scroll', () => {
-    const progress = window.scrollY / (document.documentElement.scrollHeight - window.innerHeight);
-    houseWrap.style.transform = `translateY(${progress * 50}%)`;
-  }, { passive: true });
-})();
+// Hero house stays anchored cleanly above the welcome card (no jarring scroll drift)
 
 // ============================================
 // Modal helpers
@@ -260,6 +249,42 @@ function openReelsModal(title, setKey) {
     `;
     container.appendChild(item);
   });
+
+  openModal('modal-reels');
+}
+
+function openCultureModal() {
+  const container = document.getElementById('reels-videos-container');
+  const titleEl   = document.getElementById('modal-reels-title');
+  const subtitleEl = document.querySelector('#modal-reels .modal-subtitle');
+  if (!container || !titleEl) return;
+
+  titleEl.textContent = 'Culture Careers';
+  if (subtitleEl) {
+    subtitleEl.textContent = 'Client: Culture Careers · Role: Instagram storytelling across reels, carousels, and captions.';
+  }
+
+  container.innerHTML = `
+    <div style="width:100%;">
+      <div class="culture-modal-grid">
+        <div class="culture-modal-item">
+          <button type="button" onclick="openPosterModal('assets/assets/culture-careers-reel-share.jpeg','Culture Careers Instagram story')" aria-label="View Culture Careers Instagram story fullscreen">
+            <img src="assets/assets/culture-careers-reel-share.jpeg" alt="Culture Careers Instagram story sharing a creative opportunity" />
+          </button>
+          <p class="culture-modal-caption">Instagram Story · Creative opportunity share</p>
+        </div>
+        <div class="culture-modal-item">
+          <button type="button" onclick="openPosterModal('assets/assets/culture-careers-instagram-grid.jpeg','Culture Careers Instagram posts')" aria-label="View Culture Careers Instagram grid fullscreen">
+            <img src="assets/assets/culture-careers-instagram-grid.jpeg" alt="Culture Careers Instagram posts about jobs, galleries, and career advice" />
+          </button>
+          <p class="culture-modal-caption">Instagram Grid · Carousels &amp; career advice</p>
+        </div>
+      </div>
+      <div class="culture-modal-cta">
+        <a href="https://www.instagram.com/culturecareersworld/" target="_blank" rel="noopener noreferrer" class="project-link">Visit @culturecareersworld on Instagram ↗</a>
+      </div>
+    </div>
+  `;
 
   openModal('modal-reels');
 }
